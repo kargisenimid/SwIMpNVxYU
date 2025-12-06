@@ -1,0 +1,12 @@
+import random
+
+answers = ["Yes", "No", "Maybe", "Try again later", "Outlook not so good", "Definitely", "Signs point to yes", "Cannot predict now", "Ask again later", "My sources say no"]
+
+while True:
+    question = input("Ask me a yes or no question: ")
+    answer = random.choice(answers)
+    print(answer)
+
+    play_again = input("Do you want to ask another question? (Yes/No): ")
+    if play_again.lower() != "yes":
+        break
